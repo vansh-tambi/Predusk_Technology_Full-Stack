@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-textMain font-inter antialiased;
+    background-image: radial-gradient(circle at top, rgba(94, 106, 210, 0.15) 0%, transparent 40%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-card backdrop-blur-xl border border-borderLayer shadow-2xl rounded-2xl;
+  }
+  
+  .glass-input {
+    @apply bg-[rgba(0,0,0,0.2)] border border-borderLayer text-textMain rounded-lg px-4 py-2 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-all duration-300;
+  }
+  
+  .btn-primary {
+    @apply bg-accent hover:bg-accentHover text-white px-6 py-2 rounded-lg font-medium transition-all duration-300 shadow-[0_0_15px_rgba(94,106,210,0.3)] hover:shadow-[0_0_25px_rgba(94,106,210,0.5)];
+  }
+
+  .btn-secondary {
+    @apply bg-[rgba(255,255,255,0.05)] hover:bg-[rgba(255,255,255,0.1)] text-textMain border border-borderLayer px-6 py-2 rounded-lg font-medium transition-all duration-300;
+  }
+
+  .status-badge {
+    @apply px-3 py-1 text-xs font-semibold rounded-full border;
+  }
+  .status-pending {
+    @apply bg-yellow-500/10 text-yellow-500 border-yellow-500/20;
+  }
+  .status-processing {
+    @apply bg-blue-500/10 text-blue-400 border-blue-500/20;
+  }
+  .status-completed {
+    @apply bg-green-500/10 text-green-400 border-green-500/20;
+  }
+  .status-failed {
+    @apply bg-red-500/10 text-red-400 border-red-500/20;
+  }
+}
